@@ -1,3 +1,2 @@
-s = input()
-ers = input()
-print(s.replace(ers, "*"))
+titanic = pd.read_csv(url)
+titanic.shape

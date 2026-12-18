@@ -4,4 +4,5 @@
     "editor.formatOnSave": false
   },
   "code-runner.saveFileBeforeRun": true,
+  "python.terminal.useEnvFile": true,
 }

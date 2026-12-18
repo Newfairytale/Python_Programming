@@ -66,6 +66,7 @@ with open(FILE_PATH, "r", encoding="utf-8") as f:
 
 with open(FILE_PATH, "r", encoding="utf-8") as f:
     for line in f:                      # 파일 객체의 반복자 이용 (가장 많이 쓰임)
+        # print(f)
         print(line.strip())             # 줄바꿈 제거
 
 
